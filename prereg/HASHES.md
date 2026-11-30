@@ -14,3 +14,4 @@ Each file was written and made read-only before the corresponding measurements w
 | lcap_v1.json | `9965601dc04f390e8962c05f4b205ddebfc482224aad08228390642bd115d8ea` | long-context scheduling: KV-capacity boundary (1M C=10/12, 512K C=20/24), head-of-line blocking of short requests behind a 1M prefill, P/D at 128K/240K (C=1/4/8/16) | 2026-11-27 02:36 (public before runs) |
 | scale_s1_v1.json | `a2677b57de10b5fe602234026dcadb0b645def66906f3925b5cf741f13d711e6` | scale S1: P/D ratio & scale (1P1D..3P1D, 4P4D/2P6D/6P2D) vs colocated replicas | 2026-11-27 03:00 |
 | scale_s2_v1.json | `7baeeb661ceb9b13dc2aa6336512cb7fb2efeb9d56d6299696c6da3475f307c5` | scale S2: MoRI-EP scaling 2/4/8 nodes after the receive-row fix | 2026-11-27 03:00 |
+| sdar_offgrid_v1.json | `915f264171aa4222169ad46dd0738c9b0cca74993c2f5ffe560df33e66f067ab` | SDAR-8B SGLang concurrency curves at off-grid knobs (t 0.75/0.85 x mrr 12/24) | 2026-11-30 06:48 |
